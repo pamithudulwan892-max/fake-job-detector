@@ -1,0 +1,131 @@
+{
+  "rows_raw": 17880,
+  "fake_raw": 866,
+  "rows": 15690,
+  "fake": 707,
+  "groups": 4085,
+  "fake_groups": 348,
+  "split_test": {
+    "Random split, raw data": {
+      "pr_auc": 0.924,
+      "roc_auc": 0.989,
+      "precision": 0.883,
+      "recall": 0.84,
+      "accuracy": 0.987,
+      "pr_auc_sd": 0.016,
+      "pr_auc_per_fold": [
+        0.926,
+        0.935,
+        0.903,
+        0.945,
+        0.907
+      ]
+    },
+    "Random split, copies removed": {
+      "pr_auc": 0.888,
+      "roc_auc": 0.983,
+      "precision": 0.863,
+      "recall": 0.808,
+      "accuracy": 0.986,
+      "pr_auc_sd": 0.018,
+      "pr_auc_per_fold": [
+        0.857,
+        0.879,
+        0.896,
+        0.902,
+        0.905
+      ]
+    },
+    "Split by company": {
+      "pr_auc": 0.515,
+      "roc_auc": 0.867,
+      "precision": 0.634,
+      "recall": 0.425,
+      "accuracy": 0.964,
+      "pr_auc_sd": 0.156,
+      "pr_auc_per_fold": [
+        0.55,
+        0.219,
+        0.614,
+        0.526,
+        0.664
+      ]
+    }
+  },
+  "models": {
+    "Logistic regression": {
+      "pr_auc": 0.515,
+      "roc_auc": 0.867,
+      "precision": 0.634,
+      "recall": 0.425,
+      "accuracy": 0.964,
+      "pr_auc_sd": 0.156,
+      "pr_auc_per_fold": [
+        0.55,
+        0.219,
+        0.614,
+        0.526,
+        0.664
+      ]
+    },
+    "Logistic regression (more regularised)": {
+      "pr_auc": 0.479,
+      "roc_auc": 0.859,
+      "precision": 0.447,
+      "recall": 0.479,
+      "accuracy": 0.948,
+      "pr_auc_sd": 0.155,
+      "pr_auc_per_fold": [
+        0.505,
+        0.212,
+        0.606,
+        0.424,
+        0.649
+      ]
+    },
+    "Naive Bayes": {
+      "pr_auc": 0.337,
+      "roc_auc": 0.833,
+      "precision": 0.197,
+      "recall": 0.584,
+      "accuracy": 0.862,
+      "pr_auc_sd": 0.087,
+      "pr_auc_per_fold": [
+        0.448,
+        0.223,
+        0.344,
+        0.257,
+        0.413
+      ]
+    },
+    "Random forest on SVD": {
+      "pr_auc": 0.318,
+      "roc_auc": 0.837,
+      "precision": 0.696,
+      "recall": 0.092,
+      "accuracy": 0.957,
+      "pr_auc_sd": 0.109,
+      "pr_auc_per_fold": [
+        0.388,
+        0.127,
+        0.445,
+        0.286,
+        0.343
+      ]
+    }
+  },
+  "best_model": "Logistic regression",
+  "high_risk_cv": {
+    "flagged": 336,
+    "fake_caught": 246,
+    "precision": 0.732,
+    "recall": 0.348
+  },
+  "threshold_high": 0.634,
+  "threshold_medium": 0.243,
+  "medium_or_high_cv": {
+    "precision": 0.355,
+    "recall": 0.583
+  },
+  "always_real_accuracy": 0.955
+}
